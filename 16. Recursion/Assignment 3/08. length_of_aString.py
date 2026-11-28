@@ -9,6 +9,18 @@
 
 
 
+# ==========> Error <==================
+
+# str = input("Enter a string => ")
+# def find_length(str,count=0):
+#     if str[-1] == "":
+#         return ""
+#     count+=1
+#     find_length(str[:-1])
+#     return count
+# print(find_length(str))
+
+
 
 
 
