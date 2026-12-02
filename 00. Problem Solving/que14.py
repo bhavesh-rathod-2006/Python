@@ -13,6 +13,6 @@ def myFunc():
 counter = myFunc()
 
 
-print(counter())  # Bhavesh RAthod
-print(counter())  # Bhavesh RAthod RAthod
-print(counter())  # Bhavesh RAthod RAthod RAthod
+print(counter())  # Bhavesh Rathod
+print(counter())  # Bhavesh Rathod Rathod
+print(counter())  # Bhavesh Rathod Rathod Rathod
